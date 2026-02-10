@@ -1,0 +1,2412 @@
+[
+  {
+    "name": "WASHINGTON CREEK AT WINDIGO, MI",
+    "code": "04001000",
+    "latitude": 47.92138906,
+    "longitude": -89.14590845,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BLACK RIVER NEAR BESSEMER, MI",
+    "code": "04031000",
+    "latitude": 46.5113361,
+    "longitude": -90.0746179,
+    "water_level": "2.55",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:00:00.000-06:00"
+  },
+  {
+    "name": "PRESQUE ISLE RIVER NEAR CONNORVILLE, MI",
+    "code": "04032150",
+    "latitude": 46.69609487,
+    "longitude": -89.97399254,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "MINERAL RIVER DS OF NATIVE CK NR SILVER CITY, MI",
+    "code": "040325155",
+    "latitude": 46.83227778,
+    "longitude": -89.546,
+    "water_level": "8.74",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "MIDDLE BRANCH ONTONAGON RIVER NEAR PAULDING, MI",
+    "code": "04033000",
+    "latitude": 46.3568916,
+    "longitude": -89.0765285,
+    "water_level": "5.50",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "LAKE GOGEBIC NEAR BERGLAND, MI",
+    "code": "04035995",
+    "latitude": 46.5885582,
+    "longitude": -89.547931,
+    "water_level": "1.37",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "WEST BRANCH ONTONAGON RIVER NEAR BERGLAND, MI",
+    "code": "04036000",
+    "latitude": 46.5874471,
+    "longitude": -89.5418197,
+    "water_level": "2.62",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CISCO LAKE NEAR WATERSMEET, MI",
+    "code": "04037400",
+    "latitude": 46.2527262,
+    "longitude": -89.4520913,
+    "water_level": "4.04",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:45:00.000-06:00"
+  },
+  {
+    "name": "CISCO BRANCH ONTONAGON R AT CISCO LAKE OUTLET, MI",
+    "code": "04037500",
+    "latitude": 46.25330556,
+    "longitude": -89.4524722,
+    "water_level": "4.41",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:00:00.000-06:00"
+  },
+  {
+    "name": "ONTONAGON RIVER NEAR ROCKLAND, MI",
+    "code": "04040000",
+    "latitude": 46.7207742,
+    "longitude": -89.207086,
+    "water_level": "8.45",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "STURGEON RIVER NEAR SIDNAW, MI",
+    "code": "04040500",
+    "latitude": 46.58410589,
+    "longitude": -88.5759697,
+    "water_level": "4.44",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "STURGEON RIVER NEAR ALSTON, MI",
+    "code": "04041500",
+    "latitude": 46.7258333,
+    "longitude": -88.6624167,
+    "water_level": "4.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PILGRIM RIVER AT PARADISE RD NR DODGEVILLE, MI",
+    "code": "04043016",
+    "latitude": 47.0840943,
+    "longitude": -88.5506792,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "TRAP ROCK RIVER NEAR LAKE LINDEN, MI",
+    "code": "04043050",
+    "latitude": 47.22853637,
+    "longitude": -88.3853928,
+    "water_level": "3.25",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "FALLS RIVER NEAR L'ANSE, MI",
+    "code": "04043097",
+    "latitude": 46.7346552,
+    "longitude": -88.4431868,
+    "water_level": "4.74",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "SILVER RIVER NEAR L'ANSE, MI",
+    "code": "04043150",
+    "latitude": 46.80409698,
+    "longitude": -88.3170724,
+    "water_level": "7.52",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "SALMON TROUT RIVER NEAR BIG BAY, MI",
+    "code": "04043238",
+    "latitude": 46.78214818,
+    "longitude": -87.8776299,
+    "water_level": "0.44",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "EAST BRANCH SALMON TROUT RIVER NEAR DODGE CITY, MI",
+    "code": "04043244",
+    "latitude": 46.7857589,
+    "longitude": -87.8523522,
+    "water_level": "1.65",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "DEAD RIVER AT MARQUETTE, MI",
+    "code": "04044003",
+    "latitude": 46.5716944,
+    "longitude": -87.4103611,
+    "water_level": "6.03",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "WHETSTONE BROOK AT ALTAMONT ST AT MARQUETTE, MI",
+    "code": "04044090",
+    "latitude": 46.53882217,
+    "longitude": -87.4040279,
+    "water_level": "0.78",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "AU TRAIN RIVER AT FOREST LAKE, MI",
+    "code": "04044724",
+    "latitude": 46.34077908,
+    "longitude": -86.8501514,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2025-05-16T06:45:00.000-05:00"
+  },
+  {
+    "name": "MINERS RIVER NR MUNISING, MI",
+    "code": "04044755",
+    "latitude": 46.48777525,
+    "longitude": -86.54053381,
+    "water_level": "1.27",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "TAHQUAMENON RIVER NEAR PARADISE, MI",
+    "code": "04045500",
+    "latitude": 46.5745833,
+    "longitude": -85.26963889,
+    "water_level": "4.12",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "BLACK RIVER NEAR GARNET, MI",
+    "code": "04046000",
+    "latitude": 46.11780556,
+    "longitude": -85.36605556,
+    "water_level": "2.70",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "MANISTIQUE RIVER NEAR MANISTIQUE, MI",
+    "code": "04056500",
+    "latitude": 46.03055272,
+    "longitude": -86.16107585,
+    "water_level": "6.10",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:45:00.000-05:00"
+  },
+  {
+    "name": "STURGEON RIVER NEAR NAHMA JUNCTION, MI",
+    "code": "04057510",
+    "latitude": 45.9430235,
+    "longitude": -86.7056997,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2025-12-03T10:45:00.000-05:00"
+  },
+  {
+    "name": "MIDDLE BRANCH ESCANABA RIVER AT HUMBOLDT, MI",
+    "code": "04057800",
+    "latitude": 46.49910267,
+    "longitude": -87.8865238,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "GREENWOOD RESERVOIR NEAR GREENWOOD, MI",
+    "code": "04057811",
+    "latitude": 46.4421599,
+    "longitude": -87.8006905,
+    "water_level": "114.84",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "GREENWOOD AFTERBAY NEAR GREENWOOD, MI",
+    "code": "04057812",
+    "latitude": 46.4421599,
+    "longitude": -87.8006905,
+    "water_level": "80.47",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GREENWOOD DIVERSION NEAR GREENWOOD, MI",
+    "code": "04057813",
+    "latitude": 46.43438238,
+    "longitude": -87.7695795,
+    "water_level": "1.27",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GREENWOOD RELEASE NEAR GREENWOOD, MI",
+    "code": "04057814",
+    "latitude": 46.4393822,
+    "longitude": -87.7979128,
+    "water_level": "2.32",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "MIDDLE BRANCH ESCANABA RIVER NR PRINCETON, MI",
+    "code": "04058100",
+    "latitude": 46.3171649,
+    "longitude": -87.5020817,
+    "water_level": "1.64",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "SCHWEITZER RESERVOIR NEAR PALMER, MI",
+    "code": "04058190",
+    "latitude": 46.4166052,
+    "longitude": -87.6468026,
+    "water_level": "36.45",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "SCHWEITZER CREEK NEAR PALMER, MI",
+    "code": "04058200",
+    "latitude": 46.41104987,
+    "longitude": -87.6243028,
+    "water_level": "3.19",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ESCANABA RIVER AT CORNELL, MI",
+    "code": "04059000",
+    "latitude": 45.90891667,
+    "longitude": -87.2135278,
+    "water_level": "2.95",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "ESCANABA RIVER NEAR WELLS, MI",
+    "code": "04059034",
+    "latitude": 45.80607766,
+    "longitude": -87.0976366,
+    "water_level": "1.67",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2025-09-30T23:45:00.000-05:00"
+  },
+  {
+    "name": "FORD RIVER NEAR HYDE, MI",
+    "code": "04059500",
+    "latitude": 45.7549674,
+    "longitude": -87.2020793,
+    "water_level": "3.23",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "CEDAR RIVER AT COUNTY ROAD 366 NR CEDAR RIVER, MI",
+    "code": "04059750",
+    "latitude": 45.52388889,
+    "longitude": -87.395,
+    "water_level": "19.41",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:45:00.000-06:00"
+  },
+  {
+    "name": "IRON RIVER AT CASPIAN, MI",
+    "code": "04060500",
+    "latitude": 46.05856639,
+    "longitude": -88.627354,
+    "water_level": "4.22",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:30:00.000-06:00"
+  },
+  {
+    "name": "BRULE RIVER AT US HIGHWAY 2 NEAR FLORENCE, WI",
+    "code": "04060993",
+    "latitude": 45.96078737,
+    "longitude": -88.3159663,
+    "water_level": "5.08",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:30:00.000-06:00"
+  },
+  {
+    "name": "PAINT RIVER NEAR ALPHA, MI",
+    "code": "04062000",
+    "latitude": 46.0110635,
+    "longitude": -88.2584682,
+    "water_level": "4.00",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:15:00.000-06:00"
+  },
+  {
+    "name": "MICHIGAMME RIVER NEAR CRYSTAL FALLS, MI",
+    "code": "04062500",
+    "latitude": 46.113838,
+    "longitude": -88.2159687,
+    "water_level": "4.41",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-06:00"
+  },
+  {
+    "name": "MENOMINEE RIVER AT US HWY-2 NEAR IRON MOUNTAIN, MI",
+    "code": "04063522",
+    "latitude": 45.86606566,
+    "longitude": -88.074573,
+    "water_level": "15.49",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:24:00.000-06:00"
+  },
+  {
+    "name": "STURGEON RIVER AT US HWY-2 AT LORETTO, MI",
+    "code": "04065650",
+    "latitude": 45.77607029,
+    "longitude": -87.82845849,
+    "water_level": "2.65",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:00:00.000-06:00"
+  },
+  {
+    "name": "MENOMINEE RIVER NEAR VULCAN, MI",
+    "code": "04065722",
+    "latitude": 45.7366265,
+    "longitude": -87.86345709,
+    "water_level": "6.14",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:00:00.000-06:00"
+  },
+  {
+    "name": "MENOMINEE RIVER AT WHITE RAPIDS DAM NEAR BANAT, MI",
+    "code": "04066030",
+    "latitude": 45.4819444,
+    "longitude": -87.8022222,
+    "water_level": "7.50",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-01-23T23:05:00.000-06:00"
+  },
+  {
+    "name": "MENOMINEE RIVER AT KOSS, MI",
+    "code": "04066800",
+    "latitude": 45.38719517,
+    "longitude": -87.7020585,
+    "water_level": "11.20",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:00:00.000-06:00"
+  },
+  {
+    "name": "GALIEN RIVER NEAR SAWYER, MI",
+    "code": "04096015",
+    "latitude": 41.87365438,
+    "longitude": -86.5750216,
+    "water_level": "6.90",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "ST. JOSEPH RIVER AT BURLINGTON, MI",
+    "code": "04096405",
+    "latitude": 42.1031014,
+    "longitude": -85.0799764,
+    "water_level": "3.78",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH HOG CREEK NEAR ALLEN, MI",
+    "code": "04096515",
+    "latitude": 41.94865859,
+    "longitude": -84.8277403,
+    "water_level": "2.29",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "HOG CREEK AT CADY RD AT HODUNK, MI",
+    "code": "04096590",
+    "latitude": 42.024179,
+    "longitude": -85.05492971,
+    "water_level": "2.83",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "BEAR CREEK AT LAWRENCE ROAD NEAR LEONIDAS, MI",
+    "code": "04096970",
+    "latitude": 42.04251236,
+    "longitude": -85.3616067,
+    "water_level": "2.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "LITTLE PORTAGE CR AT LANE ST AT MENDON, MI",
+    "code": "040970647",
+    "latitude": 42.01109444,
+    "longitude": -85.4572167,
+    "water_level": "1.84",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "AUSTIN LAKE NEAR KALAMAZOO, MI",
+    "code": "04097188",
+    "latitude": 42.19084466,
+    "longitude": -85.5507796,
+    "water_level": "6.26",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PORTAGE RIVER AT FIFTH AVENUE AT THREE RIVERS, MI",
+    "code": "04097345",
+    "latitude": 41.94695769,
+    "longitude": -85.6285602,
+    "water_level": "2.60",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ROCKY RIVER AT BENT RD AT HOWARDSVILLE, MI",
+    "code": "04097349",
+    "latitude": 42.02440556,
+    "longitude": -85.7181861,
+    "water_level": "3.48",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "ST. JOSEPH RIVER AT THREE RIVERS, MI",
+    "code": "04097500",
+    "latitude": 41.94032575,
+    "longitude": -85.6327707,
+    "water_level": "3.32",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PRAIRIE RIVER AT US 12 NEAR BURR OAK, MI",
+    "code": "040975299",
+    "latitude": 41.83638889,
+    "longitude": -85.2708333,
+    "water_level": "15.29",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "PRAIRIE RIVER NEAR NOTTAWA, MI",
+    "code": "04097540",
+    "latitude": 41.88838304,
+    "longitude": -85.409428,
+    "water_level": "3.79",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SPRING CREEK AT RAMBADT ROAD NEAR CENTREVILLE, MI",
+    "code": "0409754132",
+    "latitude": 41.9431051,
+    "longitude": -85.4880439,
+    "water_level": "1.71",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "MILL CREEK AT QUAKER STREET NEAR MOTTVILLE, MI",
+    "code": "04098980",
+    "latitude": 41.83060445,
+    "longitude": -85.74304939,
+    "water_level": "4.31",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "ST. JOSEPH RIVER AT MOTTVILLE, MI",
+    "code": "04099000",
+    "latitude": 41.80088279,
+    "longitude": -85.7561047,
+    "water_level": "2.94",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "ST. JOSEPH RIVER AT BERTRAND, MICH.",
+    "code": "04101400",
+    "latitude": 41.77445932,
+    "longitude": -86.26719295,
+    "water_level": "9.76",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "ST. JOSEPH RIVER AT NILES, MI",
+    "code": "04101500",
+    "latitude": 41.8292138,
+    "longitude": -86.2597325,
+    "water_level": "5.03",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "OSBORN DRAIN AT DEWEY LAKE ST NR GLENWOOD, MI",
+    "code": "041015313",
+    "latitude": 42.05587699,
+    "longitude": -86.0689021,
+    "water_level": "2.43",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "DOWAGIAC RIVER AT STATE HWY 51 NEAR DOWAGIAC, MI",
+    "code": "04101535",
+    "latitude": 42.02777778,
+    "longitude": -86.1075,
+    "water_level": "3.04",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "DOWAGIAC CREEK AT DUTCH SETTLEMENT RD NR DOWAGIAC,",
+    "code": "04101590",
+    "latitude": 41.9836111,
+    "longitude": -86.0027778,
+    "water_level": "3.13",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "DOWAGIAC RIVER AT SUMNERVILLE, MI",
+    "code": "04101800",
+    "latitude": 41.9133797,
+    "longitude": -86.2130676,
+    "water_level": "5.78",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH PAW PAW RIVER NEAR PAW PAW, MI",
+    "code": "04102148",
+    "latitude": 42.2005953,
+    "longitude": -85.9014021,
+    "water_level": "4.18",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PAW PAW RIVER AT RIVERSIDE, MI",
+    "code": "04102500",
+    "latitude": 42.18642675,
+    "longitude": -86.3689124,
+    "water_level": "6.99",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH BLACK RIVER NEAR BANGOR, MI",
+    "code": "04102700",
+    "latitude": 42.35420009,
+    "longitude": -86.1875265,
+    "water_level": "3.73",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "S.B. KALAMAZOO RIVER AT GROVER RD NR HANOVER, MI",
+    "code": "04102786",
+    "latitude": 42.0764005,
+    "longitude": -84.59269182,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CONGER DR AT W LICHFIELD RD NR MOSHERVILLE, MI",
+    "code": "041027907",
+    "latitude": 42.0436,
+    "longitude": -84.6905167,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "RICE CREEK AT MONROE STREET AT MARSHALL, MI",
+    "code": "04103490",
+    "latitude": 42.2664309,
+    "longitude": -84.9585922,
+    "water_level": "3.68",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "KALAMAZOO RIVER AT MARSHALL, MI",
+    "code": "04103500",
+    "latitude": 42.2647643,
+    "longitude": -84.96387,
+    "water_level": "4.19",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "DICKINSON CREEK NEAR CERESCO, MI",
+    "code": "041035285",
+    "latitude": 42.29143066,
+    "longitude": -85.1130435,
+    "water_level": "1.36",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "WANADOGA CREEK NEAR BATTLE CREEK, MI",
+    "code": "04104945",
+    "latitude": 42.3964281,
+    "longitude": -85.13166,
+    "water_level": "3.82",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BATTLE CREEK AT BATTLE CREEK, MI",
+    "code": "04105000",
+    "latitude": 42.33142969,
+    "longitude": -85.1536025,
+    "water_level": "0.81",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "KALAMAZOO RIVER NEAR BATTLE CREEK, MI",
+    "code": "04105500",
+    "latitude": 42.32392989,
+    "longitude": -85.1974929,
+    "water_level": "3.02",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "AUGUSTA CREEK NEAR AUGUSTA, MI",
+    "code": "04105700",
+    "latitude": 42.3533734,
+    "longitude": -85.3538894,
+    "water_level": "0.98",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "KALAMAZOO RIVER AT COMSTOCK, MI",
+    "code": "04106000",
+    "latitude": 42.28559716,
+    "longitude": -85.513893,
+    "water_level": "4.14",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "WEST FORK PORTAGE CREEK NEAR OSHTEMO, MI",
+    "code": "04106320",
+    "latitude": 42.23531839,
+    "longitude": -85.6483389,
+    "water_level": "1.47",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "WEST FORK PORTAGE CREEK AT KALAMAZOO, MI",
+    "code": "04106400",
+    "latitude": 42.2444854,
+    "longitude": -85.6144495,
+    "water_level": "2.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PORTAGE CREEK AT KALAMAZOO, MI",
+    "code": "04106500",
+    "latitude": 42.2742075,
+    "longitude": -85.5763942,
+    "water_level": "2.34",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "KALAMAZOO RIVER NEAR ALLEGAN, MI",
+    "code": "04107850",
+    "latitude": 42.48225575,
+    "longitude": -85.798355,
+    "water_level": "7.72",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "RABBIT RIVER NEAR HOPKINS, MI",
+    "code": "04108600",
+    "latitude": 42.6422537,
+    "longitude": -85.7219681,
+    "water_level": "3.37",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "KALAMAZOO RIVER AT NEW RICHMOND, MI",
+    "code": "04108660",
+    "latitude": 42.65085976,
+    "longitude": -86.106703,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MACATAWA RIVER AT STATE ROAD NEAR ZEELAND, MI",
+    "code": "04108800",
+    "latitude": 42.77919167,
+    "longitude": -86.0183722,
+    "water_level": "2.81",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PIGEON RIVER AT 120TH AVENUE NR OLIVE CENTER, MI",
+    "code": "04108862",
+    "latitude": 42.93279984,
+    "longitude": -86.08198959,
+    "water_level": "2.72",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT JACKSON, MI",
+    "code": "04109000",
+    "latitude": 42.28364676,
+    "longitude": -84.4088483,
+    "water_level": "9.40",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER NEAR EATON RAPIDS, MI",
+    "code": "04111000",
+    "latitude": 42.5347305,
+    "longitude": -84.62297,
+    "water_level": "2.28",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "RED CEDAR RIVER NEAR WILLIAMSTON, MI",
+    "code": "04111379",
+    "latitude": 42.6830899,
+    "longitude": -84.2191329,
+    "water_level": "3.34",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "SLOAN CREEK NEAR WILLIAMSTON, MI",
+    "code": "04112000",
+    "latitude": 42.67586828,
+    "longitude": -84.3638605,
+    "water_level": "1.76",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "RED CEDAR RIVER AT EAST LANSING, MI",
+    "code": "04112500",
+    "latitude": 42.72722913,
+    "longitude": -84.47796479,
+    "water_level": "3.46",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "SYCAMORE CREEK AT HOLT ROAD NEAR HOLT, MI",
+    "code": "04112850",
+    "latitude": 42.6403134,
+    "longitude": -84.4827533,
+    "water_level": "2.99",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT LANSING, MI",
+    "code": "04113000",
+    "latitude": 42.75059039,
+    "longitude": -84.555257,
+    "water_level": "2.40",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT PORTLAND, MI",
+    "code": "04114000",
+    "latitude": 42.85642289,
+    "longitude": -84.9122182,
+    "water_level": "6.13",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "LOOKING GLASS RIVER NEAR EAGLE, MI",
+    "code": "04114498",
+    "latitude": 42.82809018,
+    "longitude": -84.7594339,
+    "water_level": "3.55",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "MAPLE RIVER AT MAPLE RAPIDS, MI",
+    "code": "04115000",
+    "latitude": 43.10975485,
+    "longitude": -84.6930521,
+    "water_level": "3.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "FISH CREEK NEAR CRYSTAL, MI",
+    "code": "04115265",
+    "latitude": 43.2497545,
+    "longitude": -84.9811245,
+    "water_level": "2.14",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT IONIA, MI",
+    "code": "04116000",
+    "latitude": 42.971977,
+    "longitude": -85.0691725,
+    "water_level": "9.41",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "FLAT RIVER AT SMYRNA, MI",
+    "code": "04116500",
+    "latitude": 43.05280928,
+    "longitude": -85.2647392,
+    "water_level": "3.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "QUAKER BROOK AT STATE HWY M-66 NEAR NASHVILLE, MI",
+    "code": "04117004",
+    "latitude": 42.5672584,
+    "longitude": -85.0949975,
+    "water_level": "2.56",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "THORNAPPLE RIVER NEAR HASTINGS, MI",
+    "code": "04117500",
+    "latitude": 42.6158688,
+    "longitude": -85.2363933,
+    "water_level": "3.16",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "THORNAPPLE RIVER NEAR CALEDONIA, MI",
+    "code": "04118000",
+    "latitude": 42.8111429,
+    "longitude": -85.4833523,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT ADA, MI",
+    "code": "04118105",
+    "latitude": 42.9569741,
+    "longitude": -85.4775228,
+    "water_level": "8.07",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ROGUE RIVER NEAR ROCKFORD, MI",
+    "code": "04118500",
+    "latitude": 43.0822491,
+    "longitude": -85.5908648,
+    "water_level": "4.42",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT N PARK ST NE AT GRAND RAPIDS, MI",
+    "code": "04118564",
+    "latitude": 43.02277778,
+    "longitude": -85.6608333,
+    "water_level": "4.49",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT GRAND RAPIDS, MI",
+    "code": "04119000",
+    "latitude": 42.963082,
+    "longitude": -85.6772533,
+    "water_level": "2.22",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "PLASTER CREEK AT 28TH STREET AT GRAND RAPIDS, MI",
+    "code": "04119055",
+    "latitude": 42.91280557,
+    "longitude": -85.650584,
+    "water_level": "3.25",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER AT STATE HWY M-11 AT GRANDVILLE, MI",
+    "code": "04119070",
+    "latitude": 42.9153038,
+    "longitude": -85.7672555,
+    "water_level": "4.54",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "BUCK CREEK AT WILSON AVENUE AT GRANDVILLE, MI",
+    "code": "04119160",
+    "latitude": 42.9025263,
+    "longitude": -85.7628105,
+    "water_level": "4.62",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "GRAND RIVER NEAR EASTMANVILLE, MI",
+    "code": "04119400",
+    "latitude": 43.0241884,
+    "longitude": -86.0264354,
+    "water_level": "10.36",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BUTTERFIELD CR AT S MCVETY RD NR BUTTERFIELD, MI",
+    "code": "041210041",
+    "latitude": 44.27517222,
+    "longitude": -84.93316667,
+    "water_level": "11.85",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "CLAM RIVER AT VOGEL CENTER, MI",
+    "code": "04121300",
+    "latitude": 44.2005692,
+    "longitude": -85.0528147,
+    "water_level": "2.74",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CHIPPEWA CREEK AT 90TH AVENUE NEAR EVART, MI",
+    "code": "04121494",
+    "latitude": 43.9258333,
+    "longitude": -85.2666667,
+    "water_level": "1.35",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MUSKEGON RIVER AT EVART, MI",
+    "code": "04121500",
+    "latitude": 43.8991863,
+    "longitude": -85.2553192,
+    "water_level": "7.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "TWIN CREEK AT EIGHT MILE ROAD NEAR EVART, MI",
+    "code": "04121507",
+    "latitude": 43.92944444,
+    "longitude": -85.2933333,
+    "water_level": "0.86",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "LITTLE MUSKEGON RIVER NEAR OAK GROVE, MI",
+    "code": "04121944",
+    "latitude": 43.43085818,
+    "longitude": -85.5955989,
+    "water_level": "4.32",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "MUSKEGON RIVER NEAR CROTON, MI",
+    "code": "04121970",
+    "latitude": 43.43474558,
+    "longitude": -85.6653239,
+    "water_level": "4.79",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "MUSKEGON RIVER AT BRIDGE STREET AT NEWAYGO, MI",
+    "code": "04122001",
+    "latitude": 43.41694444,
+    "longitude": -85.8083333,
+    "water_level": "7.45",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "MUSKEGON RIVER AT BRIDGETON, MI",
+    "code": "04122025",
+    "latitude": 43.34724097,
+    "longitude": -85.9394978,
+    "water_level": "8.92",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BEAR CREEK NEAR MUSKEGON, MI",
+    "code": "04122100",
+    "latitude": 43.2886254,
+    "longitude": -86.2228378,
+    "water_level": "11.05",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "WHITE RIVER NEAR WHITEHALL, MI",
+    "code": "04122200",
+    "latitude": 43.46417856,
+    "longitude": -86.2325668,
+    "water_level": "2.22",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "FLOWER CR AT INDIAN BAY RD NR ROTHBURY, MI",
+    "code": "041222095",
+    "latitude": 43.47005833,
+    "longitude": -86.41700556,
+    "water_level": "11.23",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PERE MARQUETTE RIVER AT SCOTTVILLE, MI",
+    "code": "04122500",
+    "latitude": 43.9450063,
+    "longitude": -86.2786896,
+    "water_level": "2.49",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MANISTEE RIVER NEAR GRAYLING, MI",
+    "code": "04123500",
+    "latitude": 44.6930538,
+    "longitude": -84.84714145,
+    "water_level": "0.72",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MANISTEE RIVER NEAR SHERMAN, MI",
+    "code": "04124000",
+    "latitude": 44.43639239,
+    "longitude": -85.6986792,
+    "water_level": "11.98",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "MANISTEE RIVER NEAR MESICK, MI",
+    "code": "04124200",
+    "latitude": 44.3630596,
+    "longitude": -85.820905,
+    "water_level": "3.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "EAST BRANCH PINE RIVER NEAR TUSTIN, MI",
+    "code": "04124500",
+    "latitude": 44.102511,
+    "longitude": -85.5172766,
+    "water_level": "2.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "PINE RIVER AT HIGH SCHOOL BRIDGE NR HOXEYVILLE, MI",
+    "code": "04125460",
+    "latitude": 44.19334009,
+    "longitude": -85.7697863,
+    "water_level": "4.06",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "MANISTEE RIVER NEAR WELLSTON, MI",
+    "code": "04125550",
+    "latitude": 44.25944459,
+    "longitude": -85.9416248,
+    "water_level": "8.71",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "L MANISTEE R AT NINE MILE BRIDGE NR FREESOIL, MI",
+    "code": "04126195",
+    "latitude": 44.17111163,
+    "longitude": -86.10329718,
+    "water_level": "5.15",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:30:00.000-05:00"
+  },
+  {
+    "name": "PLATTE RIVER AT HONOR, MI",
+    "code": "04126740",
+    "latitude": 44.6680551,
+    "longitude": -86.0348123,
+    "water_level": "1.64",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BOARDMAN R ABOVE BROWN BRIDGE ROAD NR MAYFIELD, MI",
+    "code": "04126970",
+    "latitude": 44.65667,
+    "longitude": -85.436731,
+    "water_level": "3.07",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "BOARDMAN RIVER AT BEITNER RD NR TRAVERSE CITY, MI",
+    "code": "04127200",
+    "latitude": 44.67527949,
+    "longitude": -85.6309068,
+    "water_level": "4.60",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "CLAM LAKE OUTLET TO TORCH LAKE NR ALDEN,MI",
+    "code": "041275685",
+    "latitude": 44.94250278,
+    "longitude": -85.2836,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-01-16T11:30:00.000-05:00"
+  },
+  {
+    "name": "SPENCER CREEK AT COY ST AT ALDEN, MI",
+    "code": "041275689",
+    "latitude": 44.88088611,
+    "longitude": -85.27701389,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "TORCH RIVER AT COUNTY ROAD 593 AT TORCH RIVER, MI",
+    "code": "04127570",
+    "latitude": 44.8504,
+    "longitude": -85.3275222,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-01-16T10:36:00.000-05:00"
+  },
+  {
+    "name": "JORDAN RIVER NEAR EAST JORDAN, MI",
+    "code": "04127800",
+    "latitude": 45.10111787,
+    "longitude": -85.0972788,
+    "water_level": "3.47",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ST. MARYS RIVER AT SAULT STE. MARIE, ONTARIO",
+    "code": "04127885",
+    "latitude": 46.4983333,
+    "longitude": -84.3152778,
+    "water_level": "579.11",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "PINE RIVER NEAR RUDYARD, MI",
+    "code": "04127917",
+    "latitude": 46.19055556,
+    "longitude": -84.61222222,
+    "water_level": "2.53",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "STURGEON RIVER AT WOLVERINE, MI",
+    "code": "04127997",
+    "latitude": 45.27445746,
+    "longitude": -84.6000315,
+    "water_level": "2.80",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PIGEON RIVER NEAR VANDERBILT, MI",
+    "code": "04128990",
+    "latitude": 45.156124,
+    "longitude": -84.4675226,
+    "water_level": "2.19",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "THUNDER BAY RIVER AT HERRON ROAD NEAR BOLTON, MI",
+    "code": "04133501",
+    "latitude": 45.1241787,
+    "longitude": -83.63554,
+    "water_level": "11.63",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH AU SABLE RIVER NEAR LUZERNE, MI",
+    "code": "04135700",
+    "latitude": 44.61473849,
+    "longitude": -84.455575,
+    "water_level": "4.52",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "NB AU SABLE RIVER AT KELLOGGS BR NEAR LOVELLS, MI",
+    "code": "04135800",
+    "latitude": 44.71666452,
+    "longitude": -84.41962635,
+    "water_level": "3.52",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER NEAR RED OAK, MI",
+    "code": "04136000",
+    "latitude": 44.6769593,
+    "longitude": -84.2925146,
+    "water_level": "3.93",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER AT MIO, MI",
+    "code": "04136500",
+    "latitude": 44.66001385,
+    "longitude": -84.1311167,
+    "water_level": "2.80",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER NEAR MC KINLEY, MI",
+    "code": "04136900",
+    "latitude": 44.61277537,
+    "longitude": -83.8376616,
+    "water_level": "9.96",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER NEAR CURTISVILLE, MI",
+    "code": "04137005",
+    "latitude": 44.56084749,
+    "longitude": -83.802764,
+    "water_level": "7.97",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER NEAR AU SABLE, MI",
+    "code": "04137500",
+    "latitude": 44.43640447,
+    "longitude": -83.4338609,
+    "water_level": "8.20",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PINE RIVER AT KINGS CORNER RD NR OSCODA, MI",
+    "code": "04137680",
+    "latitude": 44.51166408,
+    "longitude": -83.4068134,
+    "water_level": "11.07",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "VAN ETTEN CREEK AT HWY F-41 AT OSCODA, MI",
+    "code": "04137716",
+    "latitude": 44.44067778,
+    "longitude": -83.34156389,
+    "water_level": "10.16",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "AU SABLE RIVER NR US23 AT OSCODA, MI",
+    "code": "041377255",
+    "latitude": 44.4170611,
+    "longitude": -83.3307472,
+    "water_level": "12.79",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "E BR AU GRES R AT E ANDREWS RD NR ALABASTER, MI",
+    "code": "04138030",
+    "latitude": 44.1435833,
+    "longitude": -83.5856278,
+    "water_level": "6.28",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "AU GRES RIVER AT S MACKINAW RD NR AU GRES, MI",
+    "code": "04138536",
+    "latitude": 44.080225,
+    "longitude": -83.6858611,
+    "water_level": "6.48",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "RIFLE RIVER NEAR STERLING, MI",
+    "code": "04142000",
+    "latitude": 44.0725203,
+    "longitude": -84.0199939,
+    "water_level": "2.36",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "PINE RIVER AT PINE RIVER RD NR STANDISH, MI",
+    "code": "04143220",
+    "latitude": 43.9830861,
+    "longitude": -83.8636167,
+    "water_level": "5.50",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "KAWKAWLIN RIVER AT STATE PARK DR AT BAY CITY, MI",
+    "code": "04143600",
+    "latitude": 43.6516333,
+    "longitude": -83.8977861,
+    "water_level": "10.34",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:02:00.000-05:00"
+  },
+  {
+    "name": "SHIAWASSEE RIVER AT OWOSSO, MI",
+    "code": "04144500",
+    "latitude": 43.01502685,
+    "longitude": -84.17997,
+    "water_level": "3.12",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "SHIAWASSEE RIVER NEAR FERGUS, MI",
+    "code": "04145000",
+    "latitude": 43.2547478,
+    "longitude": -84.1055324,
+    "water_level": "2.92",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "SWAN CREEK AT FROST ROAD NEAR FROST, MI",
+    "code": "04145785",
+    "latitude": 43.4522487,
+    "longitude": -84.1202582,
+    "water_level": "3.52",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "FARMERS CREEK NEAR LAPEER, MI",
+    "code": "04146000",
+    "latitude": 43.0447494,
+    "longitude": -83.33716779,
+    "water_level": "15.45",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH FLINT RIVER NEAR COLUMBIAVILLE,MI",
+    "code": "04146063",
+    "latitude": 43.1594706,
+    "longitude": -83.3507814,
+    "water_level": "2.06",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "FLINT RIVER NEAR OTISVILLE, MI",
+    "code": "04147500",
+    "latitude": 43.11113726,
+    "longitude": -83.5193965,
+    "water_level": "3.51",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "KEARSLEY CREEK NEAR DAVISON, MI",
+    "code": "04148140",
+    "latitude": 43.0336381,
+    "longitude": -83.5813417,
+    "water_level": "3.91",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SWARTZ CREEK AT CLAUDE AVENUE AT FLINT, MI",
+    "code": "04148295",
+    "latitude": 42.9858609,
+    "longitude": -83.7388461,
+    "water_level": "2.71",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "THREAD CREEK NEAR FLINT, MI",
+    "code": "04148440",
+    "latitude": 42.9750275,
+    "longitude": -83.6357867,
+    "water_level": "2.39",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "FLINT RIVER NEAR FLINT, MI",
+    "code": "04148500",
+    "latitude": 43.03891625,
+    "longitude": -83.771626,
+    "water_level": "3.54",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "FLINT RIVER NEAR FOSTERS, MI",
+    "code": "04149000",
+    "latitude": 43.30833635,
+    "longitude": -83.95350144,
+    "water_level": "6.47",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "CASS RIVER AT CASS CITY, MI",
+    "code": "04150500",
+    "latitude": 43.5841674,
+    "longitude": -83.175974,
+    "water_level": "5.35",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "CASS RIVER AT WAHJAMEGA, MI",
+    "code": "04150800",
+    "latitude": 43.45057745,
+    "longitude": -83.4413428,
+    "water_level": "4.00",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CASS RIVER AT FRANKENMUTH, MI",
+    "code": "04151500",
+    "latitude": 43.3278021,
+    "longitude": -83.7480196,
+    "water_level": "4.60",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "TITTABAWASSEE RIVER AT SECORD DAM NR GLADWIN, MI",
+    "code": "04152049",
+    "latitude": 44.04113225,
+    "longitude": -84.3422276,
+    "water_level": "3.04",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SOUTH BRANCH TOBACCO RIVER NEAR BEAVERTON, MI",
+    "code": "04152238",
+    "latitude": 43.8669691,
+    "longitude": -84.545289,
+    "water_level": "5.01",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "TOBACCO RIVER AT GLIDDEN ROAD AT BEAVERTON, MI",
+    "code": "04152500",
+    "latitude": 43.8794687,
+    "longitude": -84.4738977,
+    "water_level": "2.66",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "TITTABAWASSEE RIVER AT SANFORD, MI",
+    "code": "04153300",
+    "latitude": 43.6769719,
+    "longitude": -84.382499,
+    "water_level": "10.92",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SALT RIVER NEAR NORTH BRADLEY, MI",
+    "code": "04153500",
+    "latitude": 43.70305707,
+    "longitude": -84.47101865,
+    "water_level": "6.93",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T15:45:00.000-05:00"
+  },
+  {
+    "name": "CHIPPEWA RIVER AT DREW RD NR DREW, MI",
+    "code": "04153725",
+    "latitude": 43.66128889,
+    "longitude": -85.0300556,
+    "water_level": "5.03",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "N BR CHIPPEWA RIVER MERIDIAN RD NR MT PLEASANT MI",
+    "code": "04153905",
+    "latitude": 43.59268056,
+    "longitude": -84.847925,
+    "water_level": "3.51",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "CHIPPEWA RIVER NEAR MOUNT PLEASANT, MI",
+    "code": "04154000",
+    "latitude": 43.62614048,
+    "longitude": -84.70778969,
+    "water_level": "4.34",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CHIPPEWA RIVER AT S HOMER RD NR MIDLAND",
+    "code": "04154512",
+    "latitude": 43.6011083,
+    "longitude": -84.3305472,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "WOLF CREEK AT PINE GROVE ROAD NEAR VESTABURG, MI",
+    "code": "04154612",
+    "latitude": 43.4230869,
+    "longitude": -84.9502956,
+    "water_level": "2.37",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "PINE RIVER NEAR MIDLAND, MI",
+    "code": "04155500",
+    "latitude": 43.56447276,
+    "longitude": -84.3691619,
+    "water_level": "3.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "TITTABAWASSEE RIVER AT MIDLAND, MI",
+    "code": "04156000",
+    "latitude": 43.59530477,
+    "longitude": -84.2355439,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "SAGINAW RIVER AT HOLLAND AVENUE AT SAGINAW, MI",
+    "code": "04157005",
+    "latitude": 43.4219699,
+    "longitude": -83.951918,
+    "water_level": "11.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SAGINAW RIVER AT MIDLAND STREET AT BAY CITY, MI",
+    "code": "04157060",
+    "latitude": 43.60194444,
+    "longitude": -83.8922222,
+    "water_level": "577.50",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SEBEWAING RIVER AT CENTER ST AT SEBEWAING, MI",
+    "code": "04157550",
+    "latitude": 43.733175,
+    "longitude": -83.4511667,
+    "water_level": "9.46",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "PIGEON RIVER AT LIMERICK ROAD NEAR CASEVILLE, MI",
+    "code": "04159005",
+    "latitude": 43.91722158,
+    "longitude": -83.2431979,
+    "water_level": "3.97",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PINNEBOG RIVER AT KINDE RD NEAR PINNEBOG, MI",
+    "code": "04159046",
+    "latitude": 43.9352583,
+    "longitude": -83.1267472,
+    "water_level": "9.43",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "WILLOW CREEK AT MOELLER ROAD NR REDMAN, MI",
+    "code": "041590774",
+    "latitude": 43.9583333,
+    "longitude": -82.845,
+    "water_level": "2.82",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ST. CLAIR RIVER AT PORT HURON, MI",
+    "code": "04159130",
+    "latitude": 42.98697429,
+    "longitude": -82.4246369,
+    "water_level": "577.26",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BLACK RIVER NEAR JEDDO, MI",
+    "code": "04159492",
+    "latitude": 43.15086,
+    "longitude": -82.6246474,
+    "water_level": "16.53",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T08:30:00.000-05:00"
+  },
+  {
+    "name": "MILL CREEK NEAR AVOCA, MI",
+    "code": "04159900",
+    "latitude": 43.0544713,
+    "longitude": -82.734649,
+    "water_level": "1.48",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "BELLE RIVER AT MEMPHIS, MI",
+    "code": "04160600",
+    "latitude": 42.9008622,
+    "longitude": -82.7690914,
+    "water_level": "1.62",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "CLINTON RIVER AT AUBURN HILLS, MI",
+    "code": "04161000",
+    "latitude": 42.63336646,
+    "longitude": -83.2243782,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "CLINTON RIVER AT STERLING HEIGHTS, MI",
+    "code": "04161820",
+    "latitude": 42.6144781,
+    "longitude": -83.02659329,
+    "water_level": "9.00",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "RED RUN AT RYAN ROAD NEAR WARREN, MI",
+    "code": "04162010",
+    "latitude": 42.52945126,
+    "longitude": -83.06847275,
+    "water_level": "3.35",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "PLUM BROOK AT UTICA, MI",
+    "code": "04163400",
+    "latitude": 42.60142277,
+    "longitude": -83.0713165,
+    "water_level": "2.05",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "CLINTON RIVER NEAR FRASER, MI",
+    "code": "04164000",
+    "latitude": 42.57781225,
+    "longitude": -82.951589,
+    "water_level": "5.45",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "EAST POND CREEK AT ROMEO, MI",
+    "code": "04164100",
+    "latitude": 42.82252996,
+    "longitude": -83.0202102,
+    "water_level": "1.60",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "N BRANCH CLINTON R AT 26 MILE NR MEADE, MI",
+    "code": "04164151",
+    "latitude": 42.7171833,
+    "longitude": -82.90455,
+    "water_level": "5.78",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "EAST BRANCH COON CREEK AT ARMADA, MI",
+    "code": "04164300",
+    "latitude": 42.84586297,
+    "longitude": -82.8849278,
+    "water_level": "1.68",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "NORTH BRANCH CLINTON RIVER NEAR MT. CLEMENS, MI",
+    "code": "04164500",
+    "latitude": 42.62920008,
+    "longitude": -82.8888104,
+    "water_level": "4.50",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MIDDLE BRANCH CLINTON RIVER AT MACOMB, MI",
+    "code": "04164800",
+    "latitude": 42.7064207,
+    "longitude": -82.959094,
+    "water_level": "6.94",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "CLINTON RIVER AT MORAVIAN DRIVE AT MT. CLEMENS, MI",
+    "code": "04165500",
+    "latitude": 42.5958395,
+    "longitude": -82.908745,
+    "water_level": "5.38",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:18:00.000-05:00"
+  },
+  {
+    "name": "DETROIT RIVER AT FORT WAYNE AT DETROIT, MI",
+    "code": "04165710",
+    "latitude": 42.2980939,
+    "longitude": -83.0926997,
+    "water_level": "572.37",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:12:00.000-05:00"
+  },
+  {
+    "name": "RIVER ROUGE AT BIRMINGHAM, MI",
+    "code": "04166000",
+    "latitude": 42.5458678,
+    "longitude": -83.2235418,
+    "water_level": "1.82",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2020-10-01T00:00:00.000-05:00"
+  },
+  {
+    "name": "RIVER ROUGE AT SOUTHFIELD, MI",
+    "code": "04166100",
+    "latitude": 42.44750765,
+    "longitude": -83.29736958,
+    "water_level": "4.43",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "UPPER RIVER ROUGE AT FARMINGTON, MI",
+    "code": "04166300",
+    "latitude": 42.46447955,
+    "longitude": -83.369655,
+    "water_level": "3.36",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "RIVER ROUGE AT DETROIT, MI",
+    "code": "04166500",
+    "latitude": 42.3730923,
+    "longitude": -83.2546513,
+    "water_level": "5.62",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "JOHNSON CREEK AT 7 MILE RD AT NORTHVILLE, MI",
+    "code": "04166700",
+    "latitude": 42.42584134,
+    "longitude": -83.48098697,
+    "water_level": "0.73",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "MIDDLE RIVER ROUGE NEAR GARDEN CITY, MI",
+    "code": "04167000",
+    "latitude": 42.34809259,
+    "longitude": -83.31159728,
+    "water_level": "3.00",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "LOWER RIVER ROUGE AT WAYNE, MI",
+    "code": "04167625",
+    "latitude": 42.28445341,
+    "longitude": -83.42737432,
+    "water_level": "2.91",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "LOWER RIVER ROUGE AT DEARBORN, MI",
+    "code": "04168400",
+    "latitude": 42.30837099,
+    "longitude": -83.2527063,
+    "water_level": "3.35",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "ECORSE RIVER AT DEARBORN HEIGHTS, MI",
+    "code": "04168580",
+    "latitude": 42.2694826,
+    "longitude": -83.28965169,
+    "water_level": "3.01",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "FRANK AND POET DRAIN AT KING RD AT TRENTON, MI",
+    "code": "04168660",
+    "latitude": 42.15531879,
+    "longitude": -83.2060377,
+    "water_level": "4.07",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "HURON RIVER NEAR HAMBURG, MI",
+    "code": "04172000",
+    "latitude": 42.46528584,
+    "longitude": -83.7998866,
+    "water_level": "4.32",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MILL CREEK NEAR DEXTER, MI",
+    "code": "04173500",
+    "latitude": 42.30028711,
+    "longitude": -83.89822356,
+    "water_level": "5.87",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:45:00.000-05:00"
+  },
+  {
+    "name": "HURON RIVER AT ZEEB RD AT SCIO, MI",
+    "code": "04174040",
+    "latitude": 42.3237472,
+    "longitude": -83.8406333,
+    "water_level": "7.85",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T16:30:00.000-05:00"
+  },
+  {
+    "name": "ALLEN CREEK AT MOUTH AT ANN ARBOR, MI",
+    "code": "04174490",
+    "latitude": 42.2897222,
+    "longitude": -83.7461111,
+    "water_level": "0.66",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2025-09-30T23:55:00.000-05:00"
+  },
+  {
+    "name": "HURON RIVER AT ANN ARBOR, MI",
+    "code": "04174500",
+    "latitude": 42.28695372,
+    "longitude": -83.73377357,
+    "water_level": "12.34",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "MALLETTS CREEK AT ANN ARBOR, MI",
+    "code": "04174518",
+    "latitude": 42.26473161,
+    "longitude": -83.68821651,
+    "water_level": "3.15",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "RIVER RAISIN NEAR MANCHESTER, MI",
+    "code": "04175600",
+    "latitude": 42.1680947,
+    "longitude": -84.0760575,
+    "water_level": "2.13",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2025-10-01T00:00:00.000-05:00"
+  },
+  {
+    "name": "S BRANCH RIVER RAISIN AT BENNER HWAY NR CADMUS MI",
+    "code": "04175748",
+    "latitude": 41.8579611,
+    "longitude": -84.1596944,
+    "water_level": "2.92",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "RIVER RAISIN NEAR ADRIAN, MI",
+    "code": "04176000",
+    "latitude": 41.9047691,
+    "longitude": -83.98077629,
+    "water_level": "4.54",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "NILE DITCH AT ARNOLD HWY NR JASPER, MI",
+    "code": "04176063",
+    "latitude": 41.7776111,
+    "longitude": -84.03688889,
+    "water_level": "3.64",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SALINE RIVER AT AUSTIN ROAD NEAR BRIDGEWATER, MI",
+    "code": "04176356",
+    "latitude": 42.1611214,
+    "longitude": -83.84433309,
+    "water_level": "3.63",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "SALINE RIVER NEAR SALINE, MI",
+    "code": "04176400",
+    "latitude": 42.13031915,
+    "longitude": -83.7757737,
+    "water_level": "5.00",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "RIVER RAISIN NEAR MONROE, MI",
+    "code": "04176500",
+    "latitude": 41.9605671,
+    "longitude": -83.5309896,
+    "water_level": "2.91",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "MUDDY CREEK AT BELLETERRE RD NR ERIE, MI",
+    "code": "04176617",
+    "latitude": 41.82532407,
+    "longitude": -83.4657669,
+    "water_level": "1.94",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "E BR ST JOSEPH R AT TERRITORIAL RD NR WALDRON, MI",
+    "code": "04177080",
+    "latitude": 41.70945895,
+    "longitude": -84.4907444,
+    "water_level": "3.87",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "LIME CREEK AT RANGER HIGHWAY NEAR MORENCI, MI",
+    "code": "041843678",
+    "latitude": 41.75497778,
+    "longitude": -84.25168889,
+    "water_level": "4.57",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "HOUGHTON LAKE NR HOUGHTON LAKE HEIGHTS, MI",
+    "code": "442400084472801",
+    "latitude": 44.40444349,
+    "longitude": -84.79102877,
+    "water_level": "7.91",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:15:00.000-05:00"
+  },
+  {
+    "name": "LAKE ST HELEN AT ST HELEN, MI",
+    "code": "442409084274001",
+    "latitude": 44.40271944,
+    "longitude": -84.46095,
+    "water_level": "5.81",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:30:00.000-05:00"
+  },
+  {
+    "name": "CLARKS MARSH SE OUTLET NEAR OSCODA, MI",
+    "code": "442616083232301",
+    "latitude": 44.4378833,
+    "longitude": -83.3899333,
+    "water_level": "3.99",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "VAN ETTEN LAKE WEST SHORE AT OSCODA, MI",
+    "code": "442746083212201",
+    "latitude": 44.4627333,
+    "longitude": -83.3562444,
+    "water_level": "-999999",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-01-15T02:00:00.000-05:00"
+  },
+  {
+    "name": "HIGGINS LAKE NEAR ROSCOMMON, MI",
+    "code": "442805084411001",
+    "latitude": 44.4264058,
+    "longitude": -84.68197029,
+    "water_level": "5.19",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "OTSEGO LAKE NEAR GAYLORD, MI",
+    "code": "445512084415301",
+    "latitude": 44.9305688,
+    "longitude": -84.69225229,
+    "water_level": "3.81",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  },
+  {
+    "name": "INTERMEDIATE LAKE AT CENTRAL LAKE, MI",
+    "code": "450415085153501",
+    "latitude": 45.0708381,
+    "longitude": -85.25978799,
+    "water_level": "6.87",
+    "unit": "ft",
+    "variable": "Gage height, feet",
+    "timestamp": "2026-02-10T17:00:00.000-05:00"
+  }
+]
